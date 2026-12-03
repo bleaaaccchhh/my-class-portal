@@ -7,7 +7,7 @@
 <meta name="description" content="Why universal design matters, what it is, and how to build it into the web.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,16 +18,38 @@
 </header>
 <main id="main">
 <h1>Why</h1>
-<p class="lede">Accessibility is not a niche feature. It is how a site works for people.</p>
-<h2>It reaches more people than you think</h2>
-<p>About one in four US adults has a disability, according to the CDC. Many more face temporary or situational limits: a broken arm, a bright sidewalk, a loud venue.</p>
+<p class="lede">Accessibility is not a niche feature. It decides whether a site works for people at all.</p>
+<p class="big">1 in 4</p>
+<p>The CDC reports that more than 1 in 4 US adults (about 61 million people) has a disability. The most common types involve cognition (13.9%), mobility (12.2%), hearing (6.2%), and vision (5.5%). About 2 in 5 adults over 65 have one. Anyone who lives long enough joins this group, so designing for it is designing for your future self.</p>
+<h2>Disability is often temporary or situational</h2>
+<p>A broken wrist, a migraine, a bright sidewalk, a noisy venue, a baby in one arm. Each one limits how you use a screen. Permanent, temporary, and situational limits all call for the same fixes: readable text, captions, large targets, and keyboard access.</p>
 <h2>It makes things better for everyone</h2>
-<p>Sidewalk curb cuts were built for wheelchairs and now help strollers, bikes, and luggage. Captions started as an access tool and are now how many people watch video on mute.</p>
+<p>Sidewalk curb cuts were built for wheelchair users and now help people with strollers, bikes, and suitcases. This is called the curb-cut effect. The web has its own versions. Captions help people watching on mute. Dark mode helps people in dim rooms. Clear headings help people skimming on a phone.</p>
 <h2>The web is mostly failing</h2>
-<p>The WebAIM Million study finds detectable accessibility failures on the vast majority of top home pages every year. Low contrast text and missing alt text lead the list.</p>
-<h2>It is also the law and good business</h2>
-<p>Web accessibility lawsuits under the ADA are filed in the thousands each year, and accessible sites tend to rank better and convert more users.</p>
-<p class="note">Draft: replace these summaries with detailed, cited research before Dec 4.</p>
+<p>Every year WebAIM scans the home pages of the top million websites. In February 2026, <strong>95.9%</strong> had at least one detectable WCAG failure, and the average page had 56.1 errors. The same six problems keep topping the list.</p>
+<div class="table-wrap">
+<table>
+<caption>Most common failures on the top 1,000,000 home pages (WebAIM, 2026)</caption>
+<thead><tr><th scope="col">Failure</th><th scope="col">Share of pages</th></tr></thead>
+<tbody>
+<tr><th scope="row">Low contrast text</th><td>83.9%</td></tr>
+<tr><th scope="row">Images missing alt text</th><td>53.1%</td></tr>
+<tr><th scope="row">Form inputs missing labels</th><td>51%</td></tr>
+<tr><th scope="row">Empty links</th><td>46.3%</td></tr>
+<tr><th scope="row">Empty buttons</th><td>30.6%</td></tr>
+<tr><th scope="row">Missing page language</th><td>13.5%</td></tr>
+</tbody>
+</table>
+</div>
+<p>These are not hard problems. They are skipped steps, and every one is fixable in minutes. That is the case for designers and developers: the people who build the web are the ones who can fix it.</p>
+<h2>It is also the law</h2>
+<p>Digital accessibility lawsuits are common. One industry report counted 4,605 filed in 2023. The US Department of Justice has also finalized a rule requiring state and local governments, including public universities, to meet WCAG 2.1 AA, with deadlines arriving in 2027. Check ada.gov for the current dates.</p>
+<h2>It is good business</h2>
+<p>In a 2019 UK study, 71% of disabled users said they would leave a site they found hard to use. Return on Disability estimates that people with disabilities, with their friends and family, control about $13 trillion in spending power worldwide. Accessible sites also tend to rank better in search because clean structure helps people and search engines alike.</p>
+<h2>It is a question of fairness</h2>
+<p>Information, school, work, banking, and healthcare now live online. A site that excludes people shuts them out of ordinary life. Every generation of designers inherits a choice: copy what already exists, or build something that works for more people.</p>
+<h2>Sources</h2>
+<ul class="sources"><li><a href="https://www.cdc.gov/disability-and-health/articles-documents/Disability-impacts-all-of-us-infographic.html">CDC: Disability Impacts All of Us</a></li><li><a href="https://webaim.org/projects/million/">WebAIM: The Million (2026 report figures as summarized by secondary sources)</a></li><li><a href="https://accessibility.arizona.edu/accessibility-101/disability-statistics">University of Arizona: Disability statistics (UsableNet 2023, Click-Away Pound 2019, Return on Disability 2020)</a></li><li><a href="https://www.ada.gov/">ADA.gov: Department of Justice rule on web accessibility for state and local governments</a></li></ul>
 </main>
 <footer>
 <p>Finn Stevens &middot; ATLS 3150 &middot; Fall 2026 &middot; <a href="../index.html">Back to class portal</a></p>

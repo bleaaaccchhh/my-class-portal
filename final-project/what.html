@@ -7,7 +7,7 @@
 <meta name="description" content="Why universal design matters, what it is, and how to build it into the web.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,18 +18,42 @@
 </header>
 <main id="main">
 <h1>What</h1>
-<p class="lede">Universal design is designing for the widest range of users without special adaptation.</p>
+<p class="lede">Universal design is designing for the widest range of people without special adaptation.</p>
 <h2>Where it comes from</h2>
-<p>Architect Ronald Mace and a team at NC State coined the term and wrote the principles in 1997.</p>
-<h2>The seven principles</h2>
-<ol>
-<li>Equitable use</li><li>Flexibility in use</li><li>Simple and intuitive use</li><li>Perceptible information</li><li>Tolerance for error</li><li>Low physical effort</li><li>Size and space for approach and use</li>
-</ol>
-<h2>WCAG: perceivable, operable, understandable, robust</h2>
-<p>The Web Content Accessibility Guidelines turn these ideas into testable rules. Sites aim for level AA.</p>
+<p>Architect Ronald Mace coined the term. In 1997 a group at North Carolina State University's Center for Universal Design, led by Mace, wrote seven principles to guide the design of buildings, products, and environments. The idea moved into education and the web because the same logic applies: if you plan for people at the edges, everyone in the middle benefits too.</p>
+<h2>The seven principles, on the web</h2>
+<div class="table-wrap">
+<table>
+<caption>The seven principles of universal design with a web example for each</caption>
+<thead><tr><th scope="col">Principle</th><th scope="col">What it means</th><th scope="col">Web example</th></tr></thead>
+<tbody>
+<tr><th scope="row">Equitable use</th><td>Useful to people with diverse abilities</td><td>One site for everyone, not a separate &ldquo;text-only&rdquo; version</td></tr>
+<tr><th scope="row">Flexibility in use</th><td>Accommodates a range of preferences</td><td>Works with mouse, touch, keyboard, voice, and zoom</td></tr>
+<tr><th scope="row">Simple and intuitive use</th><td>Easy to understand</td><td>Plain language and consistent navigation</td></tr>
+<tr><th scope="row">Perceptible information</th><td>Communicates effectively through different senses</td><td>Alt text, captions, and sufficient contrast</td></tr>
+<tr><th scope="row">Tolerance for error</th><td>Minimizes the cost of mistakes</td><td>Clear form errors and a way to undo or confirm</td></tr>
+<tr><th scope="row">Low physical effort</th><td>Usable comfortably with minimal fatigue</td><td>Large tap targets and no timed actions</td></tr>
+<tr><th scope="row">Size and space for approach and use</th><td>Appropriate size for reach and manipulation</td><td>Spacing between links; responsive layouts</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Universal design, accessibility, and inclusive design</h2>
+<p><strong>Accessibility</strong> often means fixing barriers for specific disabilities, usually after the fact. <strong>Universal design</strong> aims to remove the barriers from the start so most people need no adaptation. <strong>Inclusive design</strong> is a close relative that stresses involving people with lived experience in the process. They overlap and work best together.</p>
+<h2>WCAG: the web's standard</h2>
+<p>The Web Content Accessibility Guidelines, from the W3C, turn these ideas into testable rules. They are organized around four principles, often shortened to POUR:</p>
+<ul>
+<li><strong>Perceivable:</strong> people can sense the content (text alternatives, captions, contrast).</li>
+<li><strong>Operable:</strong> people can use the controls (keyboard access, enough time, no seizure triggers).</li>
+<li><strong>Understandable:</strong> content and behavior are predictable and clear.</li>
+<li><strong>Robust:</strong> it works with browsers and assistive technology, now and later.</li>
+</ul>
+<p>Each rule has a conformance level: A (minimum), AA (the usual legal and industry target), and AAA (highest). The current version is WCAG 2.2, released in 2023.</p>
+<h2>Assistive technology</h2>
+<p>Screen readers such as VoiceOver and NVDA read pages aloud. Keyboards and switch devices replace the mouse. Voice control, screen magnifiers, and captions serve other needs. Semantic code is what lets all of these tools understand your page.</p>
 <h2>A spectrum, not a category</h2>
-<p>Permanent, temporary, and situational limits all shape how people use the web.</p>
-<p class="note">Draft: add examples and sources for each principle.</p>
+<p>Microsoft's Inclusive Design toolkit describes a spectrum from permanent (one arm), to temporary (an arm injury), to situational (holding a baby). Seeing it this way shows that nearly everyone benefits from accessible design at some point.</p>
+<h2>Sources</h2>
+<ul class="sources"><li><a href="https://design.ncsu.edu/research/center-for-universal-design/">NC State Center for Universal Design: The 7 Principles</a></li><li><a href="https://www.w3.org/TR/WCAG22/">W3C: Web Content Accessibility Guidelines (WCAG) 2.2</a></li><li><a href="https://inclusive.microsoft.design/">Microsoft Inclusive Design</a></li></ul>
 </main>
 <footer>
 <p>Finn Stevens &middot; ATLS 3150 &middot; Fall 2026 &middot; <a href="../index.html">Back to class portal</a></p>

@@ -7,7 +7,7 @@
 <meta name="description" content="Why universal design matters, what it is, and how to build it into the web.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -19,19 +19,47 @@
 <main id="main">
 <h1>How</h1>
 <p class="lede">Most accessibility is good HTML and CSS used on purpose.</p>
-<h2>Use semantic HTML</h2>
-<p>Use <code>header</code>, <code>nav</code>, <code>main</code>, headings in order, real buttons and links.</p>
-<h2>Describe images</h2>
-<pre><code>&lt;img src="band.jpg" alt="Four musicians on a dim stage"&gt;</code></pre>
-<h2>Check color contrast</h2>
-<p>Body text needs a 4.5:1 ratio against its background under WCAG AA.</p>
-<h2>Make it keyboard friendly</h2>
-<p>Add a skip link, keep a visible focus outline, and keep tab order logical.</p>
-<h2>Build mobile first</h2>
-<p>Write base CSS for phones, then add <code>min-width</code> media queries for larger screens.</p>
-<h2>Test it</h2>
-<p>Run the Nu validator, WAVE, and Lighthouse, then listen with VoiceOver.</p>
-<p class="note">Draft: add code examples for forms, tables, and ARIA.</p>
+<h2>1. Use semantic HTML</h2>
+<p>Use landmarks (<code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>), headings in order, and real <code>button</code> and <code>a</code> elements. Screen readers use these to let people jump around. Always set <code>&lt;html lang="en"&gt;</code>, which 13.5% of top pages still miss.</p>
+<h2>2. Describe images</h2>
+<pre><code>&lt;img src="band.jpg" alt="Four musicians on a dim stage"&gt;
+&lt;img src="divider.png" alt=""&gt;</code></pre>
+<p>Write alt text that says what the image means in context. Use an empty <code>alt=""</code> for purely decorative images so screen readers skip them.</p>
+<h2>3. Check color contrast</h2>
+<p>WCAG AA needs 4.5:1 for body text and 3:1 for large text. Never use color as the only signal. Low contrast is the most common failure on the web, so test every text color with WAVE or the WebAIM contrast checker.</p>
+<h2>4. Make type legible</h2>
+<p>Use relative units like <code>rem</code> so text scales when people zoom. Keep body text near 18px, line height around 1.5, and lines under about 80 characters.</p>
+<h2>5. Support the keyboard</h2>
+<pre><code>&lt;a class="skip" href="#main"&gt;Skip to main content&lt;/a&gt;
+
+:focus-visible { outline: 3px solid #0040c8; outline-offset: 3px; }</code></pre>
+<p>Everything you can click must be reachable with Tab, in a logical order, with a clearly visible focus style. A skip link lets keyboard users bypass the navigation.</p>
+<h2>6. Label forms and structure tables</h2>
+<pre><code>&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input id="email" type="email" autocomplete="email"&gt;
+
+&lt;table&gt;
+  &lt;caption&gt;Quarterly results&lt;/caption&gt;
+  &lt;tr&gt;&lt;th scope="col"&gt;Quarter&lt;/th&gt;&lt;th scope="col"&gt;Total&lt;/th&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+<p>Every input needs a visible label tied to it with <code>for</code> and <code>id</code>. Data tables need a caption and header cells marked with <code>scope</code>.</p>
+<h2>7. Use ARIA carefully</h2>
+<p>The first rule of ARIA is not to use it when a native HTML element does the job. WebAIM found that pages using ARIA averaged over twice as many errors as pages without it (57 vs. 27 in 2025). Bad ARIA is worse than none.</p>
+<h2>8. Build mobile first</h2>
+<pre><code>body { font-size: 1.125rem; }            /* phone first */
+@media (min-width: 48rem) {              /* then larger screens */
+  main { padding: 5rem 2.5rem; }
+}</code></pre>
+<p>Write base CSS for a small screen, then add <code>min-width</code> media queries as space grows. Include <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code> and make tap targets at least 44px tall.</p>
+<h2>9. Test, then test again</h2>
+<ul>
+<li><strong>Validate:</strong> the W3C Nu HTML validator and HTML Outliner.</li>
+<li><strong>Scan:</strong> WAVE and Lighthouse catch many issues quickly, but only some. Automated tools find only part of the problems.</li>
+<li><strong>Use it:</strong> try your keyboard only, zoom to 200%, and listen with VoiceOver (Cmd+F5 on a Mac).</li>
+<li><strong>Ask people:</strong> real users find what tools miss.</li>
+</ul>
+<h2>Sources</h2>
+<ul class="sources"><li><a href="https://www.w3.org/WAI/tutorials/">W3C WAI: Web Accessibility Tutorials</a></li><li><a href="https://webaim.org/resources/contrastchecker/">WebAIM: Contrast Checker</a></li><li><a href="https://wave.webaim.org/">WAVE Web Accessibility Evaluation Tool</a></li><li><a href="https://validator.w3.org/nu/">W3C Nu HTML Checker</a></li><li><a href="https://webaim.org/projects/million/">WebAIM: The Million</a></li></ul>
 </main>
 <footer>
 <p>Finn Stevens &middot; ATLS 3150 &middot; Fall 2026 &middot; <a href="../index.html">Back to class portal</a></p>
